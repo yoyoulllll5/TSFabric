@@ -1,0 +1,88 @@
+# config.yaml
+# ------------------------------------------------------------------
+general:
+  phase: "train"           # "train" or "test"
+  device: "cuda"           # "cuda" or "cpu"
+  step_len: 24
+  batch_size: 8
+
+paths:
+  dataset_train: "E:/DATASET/PseudoData"
+  dataset_test:  "E:/DATASET/Data"
+  output_root:   "F:/OUTPUT/TTResult"
+
+optimizer:
+  lr: 0.0005
+  weight_decay: 0.001
+  milestones: [25, 50, 75, 100, 125, 150]
+  gamma: 0.5
+
+protocols:                 # 把原來 data 字典移到 YAML
+  protocol_1_same_speed:
+    epoch: 400
+    test_epoch: 380
+    train:
+      - T1_Sh_Ib_2
+    test:
+      - T1_Sh_Ib_1
+      - T1_Sh_Ib_3
+      - T1_Sh_Id_1
+      - T1_Sh_Id_2
+      - T1_Sh_In_1
+      - T1_Sh_In_2
+      - T1_Sh_In_3
+      - T1_Sh_In_4
+      - T1_Sh_In_5
+      - T1_Sh_In_6
+  protocol_2_same_speed:
+    epoch: 400
+    test_epoch: 340
+    train:
+      - T2_Sr_Ib_1
+    test:
+      - T2_Sl_Id_1
+      - T2_Sr_Ib_2
+      - T2_Sr_Id_1
+      - T2_Sr_Id_2
+      - T2_Sr_Id_3
+  protocol_3_same_speed:
+    epoch: 800
+    test_epoch: 760
+    train:
+      - T3_Sh_Ib_1
+    test:
+      - T3_Sh_Ib_2
+      - T3_Sh_Ib_3
+      - T3_Sr_In_1
+  protocol_1_same_illu:
+    epoch: 400
+    test_epoch: 380
+    train:
+      - T1_Sr_In_1
+    test:
+      - T1_Sh_In_2
+      - T1_Sh_In_3
+      - T1_Sh_In_4
+      - T1_Sh_In_5
+      - T1_Sh_In_6
+      - T1_Sl_In_1
+      - T1_Sl_In_2
+      - T1_Sl_In_3
+  protocol_2_same_illu:
+    epoch: 400
+    test_epoch: 260
+    train:
+      - T2_Sr_Id_1
+    test:
+      - T2_Sl_Id_1
+      - T2_Sr_Id_2
+      - T2_Sr_Id_3
+  protocol_3_same_illu:
+    epoch: 600
+    test_epoch: 540
+    train:
+      - T3_Sr_Ib_1
+    test:
+      - T3_Sl_Ib_1
+      - T3_Sr_Ib_2
+      - T3_Sr_Ib_3
