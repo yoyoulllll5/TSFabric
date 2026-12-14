@@ -16,7 +16,7 @@ Image size      | 800 × 640 px (gray)
 Defect types    | Cuts, oil-stains, scratches, **cut-lines**, etc.
 Annotations     | Binary masks per frame
 ---
-### Overview of the proposed  \textbf{time-series} fabric dataset (TSfabrics).
+### Overview of the proposed  *`time-series`* fabric dataset (TSfabrics).
 
 |                | Texture |  Speed  | Frames Per Rotation | Illumination | Gray Level Distribution | Normal w/o cutlines | Normal w cutlines | Anomaly | Total |
 |:--------------:|:-------:|:-------:|:-------------------:|:------------:|:-----------------------:|:-------------------:|:-----------------:|:-------:|:-----:|
